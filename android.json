@@ -1,0 +1,24 @@
+{
+    "expansion": false,
+    "google_play_key": null,
+    "google_play_salt": null,
+    "heap_size": "3",
+    "icon_name": "D\u00e2y X\u00edch M\u1ef1c \u0110en",
+    "include_pil": false,
+    "include_sqlite": false,
+    "layout": null,
+    "name": "D\u00e2y X\u00edch M\u1ef1c \u0110en",
+    "numeric_version": 1,
+    "orientation": "sensorLandscape",
+    "package": "com.aicreative.obsidianleash",
+    "permissions": [
+        "VIBRATE",
+        "INTERNET"
+    ],
+    "source": false,
+    "store": "none",
+    "update_always": true,
+    "update_icons": true,
+    "update_keystores": true,
+    "version": "1.0"
+}
